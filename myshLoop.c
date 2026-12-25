@@ -1,5 +1,8 @@
 #include "shellFunctions.h"
 
-void myshLoop() {
-
+void mysh_loop() {
+    while (1) {
+        string *input = mysh_read_line();
+        free_string(input);
+    }
 }

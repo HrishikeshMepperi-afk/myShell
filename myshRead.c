@@ -19,6 +19,7 @@ string *mysh_read_line() {
     int c = getchar();
     size_t i = 0;
     while ((c != EOF) && (c != '\n')) {
+        //resizes the buffer holding user input if it exceeds 1024
         if (i >= buffsize) {
             buffsize += RL_BUFFSIZE;
             output->s = realloc(output->s, buffsize);
@@ -28,15 +29,17 @@ string *mysh_read_line() {
                 exit(EXIT_FAILURE);
             }
         }
-        output->s[i++] = c;
+        //put c in our string
+        output->s[i++] = (char)c;
         c = getchar();
     }
+    //ends it all with \0
     output->s[i] = '\0';
     output->len = i;
     return output;
 }
 
-void freeString(string *in) {
+void free_string(string *in) {
     free(in->s);
     free(in);
 }
