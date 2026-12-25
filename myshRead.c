@@ -44,8 +44,3 @@ void free_string(string *in) {
     free(in);
 }
 
-int main() {
-    string *input = mysh_read_line();
-    printf("%s, %zu", input->s, input->len);
-    free_string(input);
-}

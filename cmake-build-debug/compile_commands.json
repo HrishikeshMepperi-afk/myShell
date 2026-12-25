@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/myShell.dir/main.c.o -c /home/hrishikesh/CLionProjects/myShell/main.c",
+  "file": "/home/hrishikesh/CLionProjects/myShell/main.c",
+  "output": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug/CMakeFiles/myShell.dir/main.c.o"
+},
+{
+  "directory": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/myShell.dir/myshRead.c.o -c /home/hrishikesh/CLionProjects/myShell/myshRead.c",
+  "file": "/home/hrishikesh/CLionProjects/myShell/myshRead.c",
+  "output": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug/CMakeFiles/myShell.dir/myshRead.c.o"
+},
+{
+  "directory": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/myShell.dir/myshLoop.c.o -c /home/hrishikesh/CLionProjects/myShell/myshLoop.c",
+  "file": "/home/hrishikesh/CLionProjects/myShell/myshLoop.c",
+  "output": "/home/hrishikesh/CLionProjects/myShell/cmake-build-debug/CMakeFiles/myShell.dir/myshLoop.c.o"
+}
+]
