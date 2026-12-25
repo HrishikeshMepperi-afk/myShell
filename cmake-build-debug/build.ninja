@@ -65,6 +65,14 @@ build CMakeFiles/myShell.dir/myshRead.c.o: C_COMPILER__myShell_unscanned_Debug /
   OBJECT_FILE_DIR = CMakeFiles/myShell.dir
   TARGET_SUPPORT_DIR = CMakeFiles/myShell.dir
 
+build CMakeFiles/myShell.dir/myshTokenise.c.o: C_COMPILER__myShell_unscanned_Debug /home/hrishikesh/CLionProjects/myShell/myshTokenise.c || cmake_object_order_depends_target_myShell
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/myShell.dir/myshTokenise.c.o.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles/myShell.dir
+  OBJECT_FILE_DIR = CMakeFiles/myShell.dir
+  TARGET_SUPPORT_DIR = CMakeFiles/myShell.dir
+
 build CMakeFiles/myShell.dir/myshLoop.c.o: C_COMPILER__myShell_unscanned_Debug /home/hrishikesh/CLionProjects/myShell/myshLoop.c || cmake_object_order_depends_target_myShell
   CONFIG = Debug
   DEP_FILE = CMakeFiles/myShell.dir/myshLoop.c.o.d
@@ -81,7 +89,7 @@ build CMakeFiles/myShell.dir/myshLoop.c.o: C_COMPILER__myShell_unscanned_Debug /
 #############################################
 # Link the executable myShell
 
-build myShell: C_EXECUTABLE_LINKER__myShell_Debug CMakeFiles/myShell.dir/main.c.o CMakeFiles/myShell.dir/myshRead.c.o CMakeFiles/myShell.dir/myshLoop.c.o
+build myShell: C_EXECUTABLE_LINKER__myShell_Debug CMakeFiles/myShell.dir/main.c.o CMakeFiles/myShell.dir/myshRead.c.o CMakeFiles/myShell.dir/myshTokenise.c.o CMakeFiles/myShell.dir/myshLoop.c.o
   CONFIG = Debug
   DEP_FILE = CMakeFiles/myShell.dir/link.d
   FLAGS = -g

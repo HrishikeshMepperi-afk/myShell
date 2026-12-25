@@ -12,10 +12,15 @@ typedef struct {
 }string;
 void free_string(string *in);
 
+typedef struct {
+    char **token_l;
+    size_t len;
+}string_list;
+void free_string_list(string_list *in);
 
 void mysh_loop();
 string *mysh_read_line();
-void mysh_tokens(string *input);
+string_list *mysh_tokens(string *input);
 
 
 

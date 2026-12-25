@@ -1,0 +1,11 @@
+# ninja log v7
+0	16	1798215571220569711	CMakeFiles/myShell.dir/main.c.o	4c06ea42d61a49e5
+1	19	1798215571221569701	CMakeFiles/myShell.dir/myshRead.c.o	1af6afea7212579d
+1	15	1798215571222351574	CMakeFiles/myShell.dir/myshLoop.c.o	9ecaf5e9162d40e0
+1	19	1798215571222485305	CMakeFiles/myShell.dir/myshTokenise.c.o	6e132fd38c52d9e0
+0	20	1798215708848549486	build.ninja	f43bc73d65602c74
+0	20	1798215708848549486	/home/hrishikesh/CLionProjects/myShell/cmake-build-debug/cmake_install.cmake	f43bc73d65602c74
+1	23	1798215770621452064	CMakeFiles/myShell.dir/myshTokenise.c.o	6e132fd38c52d9e0
+23	37	1798215770643451831	myShell	93e8424ed7eb8d18
+0	16	1798215854313563251	CMakeFiles/myShell.dir/myshLoop.c.o	9ecaf5e9162d40e0
+16	30	1798215854328563091	myShell	93e8424ed7eb8d18
