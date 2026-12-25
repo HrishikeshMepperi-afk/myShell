@@ -5,14 +5,14 @@
 #define RL_BUFFSIZE 1024
 string *mysh_read_line() {
     size_t buffsize = RL_BUFFSIZE;
-    string *output = malloc(sizeof(string));
-    if (!output) {
+    string *input = malloc(sizeof(string));
+    if (!input) {
         perror("Error allocating memory");
         exit(EXIT_FAILURE);
     }
-    output->s = malloc(sizeof(char)*buffsize);
-    if (!output->s) {
-        free(output);
+    input->s = malloc(sizeof(char)*buffsize);
+    if (!input->s) {
+        free(input);
         perror("Error allocating memory");
         exit(EXIT_FAILURE);
     }
@@ -22,24 +22,30 @@ string *mysh_read_line() {
         //resizes the buffer holding user input if it exceeds 1024
         if (i >= buffsize) {
             buffsize += RL_BUFFSIZE;
-            output->s = realloc(output->s, buffsize);
-            if (!output->s) {
-                free(output);
+            input->s = realloc(input->s, buffsize);
+            if (!input->s) {
+                free(input);
                 perror("Error reallocating memory");
                 exit(EXIT_FAILURE);
             }
         }
         //put c in our string
-        output->s[i++] = (char)c;
+        input->s[i++] = (char)c;
         c = getchar();
     }
     //ends it all with \0
-    output->s[i] = '\0';
-    output->len = i;
-    return output;
+    input->s[i] = '\0';
+    input->len = i;
+    return input;
 }
 
 void free_string(string *in) {
     free(in->s);
     free(in);
+}
+
+int main() {
+    string *input = mysh_read_line();
+    printf("%s, %zu", input->s, input->len);
+    free_string(input);
 }
